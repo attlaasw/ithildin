@@ -95,7 +95,8 @@ The code is meant to be edited:
 | **Whois / RDAP** | Registration data for domains, IPs and AS numbers via rdap.org. | HTTPS to rdap.org and the registry |
 | **Port scan** | Built-in TCP connect scan with an OS hint from the reply TTL, or nmap: `-sV` (versions), `-O` (OS detection) or `-A` (OS, versions, scripts, traceroute). Ports: top 100, databases, or top 1000. | TCP/raw packets to the target |
 | **HTTP fingerprint** | Redirects, status, title, server/CDN/framework signatures, security headers, cookie flags. | one GET request to the site |
-| **Lockdown** | System-wide Tor (Linux, sudo). | *coming in phase 6* |
+| **Lockdown** | System-wide Tor (Linux, sudo). | same as tor browser lwk |
+| **Custom** | Add a tab, some come added already yw | depends on the tool | 
 
 Only scan or probe hosts you own or are authorized to test.
 
