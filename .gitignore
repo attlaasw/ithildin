@@ -1,0 +1,10 @@
+/target
+/dist
+
+# Personal notes and inputs from the original build, not part of the project.
+# Remove a line here if you do want to publish that file.
+/ithildin_build_prompt.md
+/test.sh
+/mock image.png
+/ascii-text.txt
+/ascii-art-text.png
